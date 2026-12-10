@@ -21,7 +21,7 @@ class FakeLogin
                     new DatabaseText('11111'),
                     new DatabaseText('Springfield'),
                 ),
-                new UserWithAddressIdentifier('00000000-0000-0000-0000-000000000000')
+                new UserWithAddressIdentifier('00000000-0000-4000-0000-000000000000')
             );
         }
 
